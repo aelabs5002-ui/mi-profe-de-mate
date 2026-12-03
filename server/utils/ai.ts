@@ -45,8 +45,19 @@ Responde ÚNICAMENTE con un objeto JSON válido con esta forma exacta (sin markd
 
 function getGeminiConfig() {
   const config = useRuntimeConfig()
-  const apiKey = (process.env.GEMINI_API_KEY || config.geminiApiKey || '').trim()
-  const model = (process.env.GEMINI_MODEL || config.geminiModel || 'gemini-2.5-flash').trim()
+  const apiKey = (
+    process.env.GEMINI_API_KEY ||
+    process.env.NUXT_GEMINI_API_KEY ||
+    process.env.GOOGLE_API_KEY ||
+    config.geminiApiKey ||
+    ''
+  ).trim()
+  const model = (
+    process.env.GEMINI_MODEL ||
+    process.env.NUXT_GEMINI_MODEL ||
+    config.geminiModel ||
+    'gemini-2.5-flash'
+  ).trim()
   return { apiKey, model }
 }
 

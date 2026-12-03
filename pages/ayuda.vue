@@ -7,7 +7,9 @@ import {
   HelpCircle,
   GraduationCap,
   Users,
-  Smile
+  Smile,
+  Download,
+  FileText
 } from 'lucide-vue-next'
 
 definePageMeta({ layout: false })
@@ -71,6 +73,56 @@ const volver = () => {
         <p class="text-sm text-blue-100">
           Tutor matemático con IA socrática para estudiantes de 9 a 15 años: nunca regala la respuesta, guía paso a paso y conecta al estudiante con sus padres y su profesor.
         </p>
+      </section>
+
+      <!-- Descarga directa de los 3 Manuales Ilustrados en PDF -->
+      <section class="card-surface border-slate-200 bg-white space-y-3">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <div>
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#2563EB] inline-flex items-center gap-1">
+              <FileText class="w-3.5 h-3.5" /> Manuales Ilustrados Panel a Panel (PDF)
+            </div>
+            <h2 class="text-base font-extrabold text-slate-900">Descarga la guía completa para compartir por WhatsApp</h2>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <a
+            href="/tutoriales/Guia-Padres-Mi-Profe-de-Mate.pdf"
+            target="_blank"
+            download="Guia-Padres-Mi-Profe-de-Mate.pdf"
+            class="rounded-2xl border-2 border-blue-200 bg-blue-50/50 hover:bg-blue-50 p-3.5 flex items-center justify-between gap-2 transition"
+          >
+            <div>
+              <div class="font-display font-extrabold text-sm text-[#1D4ED8]">👨‍👩‍👧 Guía Padres</div>
+              <div class="text-[11px] text-slate-600">11 págs. · Panel a panel</div>
+            </div>
+            <Download class="w-4 h-4 text-[#2563EB] shrink-0" />
+          </a>
+          <a
+            href="/tutoriales/Guia-Estudiantes-Mi-Profe-de-Mate.pdf"
+            target="_blank"
+            download="Guia-Estudiantes-Mi-Profe-de-Mate.pdf"
+            class="rounded-2xl border-2 border-emerald-200 bg-emerald-50/50 hover:bg-emerald-50 p-3.5 flex items-center justify-between gap-2 transition"
+          >
+            <div>
+              <div class="font-display font-extrabold text-sm text-emerald-700">👧🧒 Guía Estudiantes</div>
+              <div class="text-[11px] text-slate-600">9 págs. · Panel a panel</div>
+            </div>
+            <Download class="w-4 h-4 text-emerald-600 shrink-0" />
+          </a>
+          <a
+            href="/tutoriales/Guia-Profesores-Mi-Profe-de-Mate.pdf"
+            target="_blank"
+            download="Guia-Profesores-Mi-Profe-de-Mate.pdf"
+            class="rounded-2xl border-2 border-indigo-200 bg-indigo-50/50 hover:bg-indigo-50 p-3.5 flex items-center justify-between gap-2 transition"
+          >
+            <div>
+              <div class="font-display font-extrabold text-sm text-indigo-700">👩‍🏫 Guía Profesores</div>
+              <div class="text-[11px] text-slate-600">8 págs. · Panel a panel</div>
+            </div>
+            <Download class="w-4 h-4 text-indigo-600 shrink-0" />
+          </a>
+        </div>
       </section>
 
       <!-- Pestañas de rol -->
