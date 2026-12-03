@@ -207,7 +207,7 @@ const volver = () => {
           <div class="text-xs font-extrabold text-[#2563EB] uppercase">Paso 2 · Subir currículo escolar</div>
           <h2 class="text-base font-extrabold text-slate-900">Portal Padres → Biblioteca Tutor</h2>
           <p class="text-sm text-slate-600 leading-relaxed">
-            Entra al escudo <strong>Portal Padres</strong> con tu PIN y abre <strong>Biblioteca Tutor</strong>. Sube una <strong>foto del temario</strong> o un <strong>PDF (máx. 3 MB)</strong>: la IA lo lee sola, extrae los temas y el resumen curricular, y los prioriza automáticamente en las misiones de tu hijo/a.
+            Entra al escudo <strong>Portal Padres</strong> con tu PIN y abre <strong>Biblioteca Tutor</strong>. Como la app está en <strong>fase de prueba de campo</strong>, por ahora se permite subir currículos o documentos PDF de hasta <strong>3 MB</strong> (o una foto del temario): la IA lo lee sola, extrae los temas y el resumen curricular, y los prioriza automáticamente en las misiones de tu hijo/a.
           </p>
         </div>
 
@@ -376,9 +376,9 @@ const volver = () => {
           </p>
         </div>
         <div class="card-surface space-y-1.5">
-          <h2 class="text-sm font-extrabold text-slate-900">¿Cuál es el tamaño máximo para subir fotos y PDFs?</h2>
+          <h2 class="text-sm font-extrabold text-slate-900">¿Por qué solo se permiten currículos o PDFs de hasta 3 MB?</h2>
           <p class="text-sm text-slate-600">
-            Las <strong>fotos</strong> se comprimen automáticamente (hasta 8 MB). Los <strong>PDFs</strong> deben pesar máximo <strong>3 MB</strong>; si una guía es más pesada, tómale una foto clara con el celular a la página de ejercicios o al índice.
+            Como <strong>Mi Profe de Mate está en fase de prueba de campo</strong>, por ahora la Biblioteca de Padres y la subida de guías permiten documentos PDF de hasta <strong>3 MB</strong> (las fotos se comprimen automáticamente hasta 8 MB). Si tu currículo anual es más pesado, sube solo las páginas del <strong>índice de matemáticas</strong> o tómale una foto clara con el celular.
           </p>
         </div>
         <div class="card-surface space-y-1.5">

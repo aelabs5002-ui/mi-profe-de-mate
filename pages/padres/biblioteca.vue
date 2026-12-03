@@ -72,7 +72,7 @@ const onPickFile = async (e: Event) => {
   const isText = f.type.startsWith('text/') || /\.(txt|md|csv)$/i.test(f.name)
 
   if (isPdf && f.size > 3 * 1024 * 1024) {
-    err.value = 'El PDF es muy pesado (máximo 3 MB). Si es un libro grande, sube solo las páginas del índice o temario, o tómale una foto.'
+    err.value = 'En esta fase de prueba de campo solo se permiten currículos o documentos PDF de hasta 3 MB. Si tu programa escolar pesa más, sube solo las páginas del índice de matemáticas o tómale una foto.'
     return
   }
   if (f.size > 8 * 1024 * 1024) {
@@ -232,8 +232,8 @@ const eliminarDoc = async (id: string) => {
           <div v-if="analyzing" class="text-xs font-bold text-[#2563EB] flex items-center gap-1.5 pt-1">
             <Sparkles class="w-4 h-4 animate-pulse" /> Leyendo documento y extrayendo temas del currículo con Gemini IA...
           </div>
-          <p v-else class="text-[11px] text-slate-500">
-            Consejo: si el currículo oficial es muy largo, sube la foto o el PDF de las páginas del <strong>índice de matemáticas</strong> del grado.
+          <p v-else class="text-[11px] text-slate-600 leading-relaxed">
+            <strong>Fase de prueba de campo:</strong> por ahora solo se permite subir currículos o documentos PDF de hasta <strong>3 MB</strong>. Si tu programa anual es más pesado, sube solo las páginas del <strong>índice de matemáticas</strong> o tómale una foto clara con el celular.
           </p>
         </div>
 
